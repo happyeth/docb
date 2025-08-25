@@ -103,7 +103,6 @@ const quickLinks = [
   { name: 'Home', path: '/' },
   { name: 'About Us', path: '/about' },
   { name: 'Services', path: '/services' },
-  { name: 'Testimonials', path: '/testimonials' },
   { name: 'Contact', path: '/contact' }
 ];
 
